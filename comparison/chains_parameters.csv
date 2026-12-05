@@ -1,0 +1,145 @@
+dataset,variant,chain,parameter,model,R2_train,R2_test,MAE_test
+pb,plain,XGBR,T,XGBR,0.748,0.621,1830.067
+pb,plain,XGBR,K,XGBR,0.668,0.846,376.478
+pb,plain,XGBR,b,XGBR,0.753,0.773,1650.076
+pb,plain,XGBR,a,XGBR,0.578,0.325,1.554
+pb,plain,XGBR,K (true T as input),XGBR,0.781,0.898,297.5
+pb,plain,XGBR,a (true b as input),XGBR,0.741,0.321,1.513
+pb,plain,GBR,T,GBR,0.733,0.59,2022.605
+pb,plain,GBR,K,GBR,0.606,0.823,448.028
+pb,plain,GBR,b,GBR,0.712,0.72,2126.721
+pb,plain,GBR,a,GBR,0.498,0.35,1.765
+pb,plain,GBR,K (true T as input),GBR,0.672,0.931,268.117
+pb,plain,GBR,a (true b as input),GBR,0.659,0.624,1.304
+pb,plain,RF,T,RF,0.719,0.44,2250.015
+pb,plain,RF,K,RF,0.834,0.549,451.269
+pb,plain,RF,b,RF,0.747,0.61,2121.12
+pb,plain,RF,a,RF,0.875,0.276,1.675
+pb,plain,RF,K (true T as input),RF,0.945,0.941,234.242
+pb,plain,RF,a (true b as input),RF,0.986,0.599,1.33
+pb,plain,BEST,T,XGBR,0.748,0.621,1830.067
+pb,plain,BEST,K,GBR,0.585,0.839,425.508
+pb,plain,BEST,b,XGBR,0.753,0.773,1650.076
+pb,plain,BEST,a,GBR,0.477,0.412,1.68
+pb,plain,BEST,K (true T as input),GBR,0.672,0.931,268.117
+pb,plain,BEST,a (true b as input),GBR,0.659,0.624,1.304
+pb,log,XGBR,T,XGBR,0.842,0.657,1396.494
+pb,log,XGBR,K,XGBR,0.681,0.902,298.563
+pb,log,XGBR,b,XGBR,0.771,0.789,1275.248
+pb,log,XGBR,a,XGBR,0.701,0.268,1.76
+pb,log,XGBR,K (true T as input),XGBR,0.781,0.898,297.5
+pb,log,XGBR,a (true b as input),XGBR,0.741,0.321,1.513
+pb,log,GBR,T,GBR,0.852,0.939,547.855
+pb,log,GBR,K,GBR,0.661,0.931,273.081
+pb,log,GBR,b,GBR,0.741,0.829,1129.89
+pb,log,GBR,a,GBR,0.576,0.46,1.561
+pb,log,GBR,K (true T as input),GBR,0.672,0.931,268.117
+pb,log,GBR,a (true b as input),GBR,0.659,0.624,1.304
+pb,log,RF,T,RF,0.679,0.76,968.542
+pb,log,RF,K,RF,0.837,0.959,197.345
+pb,log,RF,b,RF,0.677,0.815,955.537
+pb,log,RF,a,RF,0.889,0.349,1.626
+pb,log,RF,K (true T as input),RF,0.945,0.941,234.242
+pb,log,RF,a (true b as input),RF,0.986,0.599,1.33
+pb,log,BEST,T,XGBR,0.842,0.657,1396.494
+pb,log,BEST,K,GBR,0.652,0.921,303.949
+pb,log,BEST,b,XGBR,0.771,0.789,1275.248
+pb,log,BEST,a,GBR,0.617,0.331,1.744
+pb,log,BEST,K (true T as input),GBR,0.672,0.931,268.117
+pb,log,BEST,a (true b as input),GBR,0.659,0.624,1.304
+cd,plain,XGBR,T,XGBR,0.743,0.695,119.9
+cd,plain,XGBR,K,XGBR,0.922,0.819,62.956
+cd,plain,XGBR,b,XGBR,0.714,0.736,119.419
+cd,plain,XGBR,a,XGBR,0.903,0.436,0.955
+cd,plain,XGBR,K (true T as input),XGBR,0.964,0.871,51.334
+cd,plain,XGBR,a (true b as input),XGBR,0.999,0.412,0.962
+cd,plain,GBR,T,GBR,0.679,0.713,116.525
+cd,plain,GBR,K,GBR,0.886,0.879,59.289
+cd,plain,GBR,b,GBR,0.725,0.714,145.157
+cd,plain,GBR,a,GBR,0.836,0.34,1.005
+cd,plain,GBR,K (true T as input),GBR,0.92,0.907,51.924
+cd,plain,GBR,a (true b as input),GBR,0.959,0.556,0.832
+cd,plain,RF,T,RF,0.737,0.706,124.827
+cd,plain,RF,K,RF,0.88,0.841,62.533
+cd,plain,RF,b,RF,0.713,0.724,143.72
+cd,plain,RF,a,RF,0.866,0.365,1.016
+cd,plain,RF,K (true T as input),RF,0.935,0.863,51.644
+cd,plain,RF,a (true b as input),RF,0.938,0.537,0.901
+cd,plain,BEST,T,GBR,0.679,0.713,116.525
+cd,plain,BEST,K,XGBR,0.911,0.84,65.842
+cd,plain,BEST,b,XGBR,0.714,0.736,119.419
+cd,plain,BEST,a,RF,0.865,0.544,0.842
+cd,plain,BEST,K (true T as input),XGBR,0.964,0.871,51.334
+cd,plain,BEST,a (true b as input),RF,0.938,0.537,0.901
+cd,log,XGBR,T,XGBR,0.945,0.883,80.638
+cd,log,XGBR,K,XGBR,0.948,0.867,48.019
+cd,log,XGBR,b,XGBR,0.951,0.436,151.014
+cd,log,XGBR,a,XGBR,0.974,0.292,1.072
+cd,log,XGBR,K (true T as input),XGBR,0.964,0.871,51.334
+cd,log,XGBR,a (true b as input),XGBR,0.999,0.412,0.962
+cd,log,GBR,T,GBR,0.932,0.879,85.415
+cd,log,GBR,K,GBR,0.913,0.903,49.521
+cd,log,GBR,b,GBR,0.792,0.702,161.714
+cd,log,GBR,a,GBR,0.894,0.391,0.945
+cd,log,GBR,K (true T as input),GBR,0.92,0.907,51.924
+cd,log,GBR,a (true b as input),GBR,0.959,0.556,0.832
+cd,log,RF,T,RF,0.661,0.589,142.611
+cd,log,RF,K,RF,0.883,0.8,65.39
+cd,log,RF,b,RF,0.714,0.644,161.965
+cd,log,RF,a,RF,0.886,0.397,0.978
+cd,log,RF,K (true T as input),RF,0.935,0.863,51.644
+cd,log,RF,a (true b as input),RF,0.938,0.537,0.901
+cd,log,BEST,T,RF,0.661,0.589,142.611
+cd,log,BEST,K,XGBR,0.926,0.852,63.581
+cd,log,BEST,b,GBR,0.792,0.702,161.714
+cd,log,BEST,a,RF,0.893,0.413,0.971
+cd,log,BEST,K (true T as input),XGBR,0.964,0.871,51.334
+cd,log,BEST,a (true b as input),RF,0.938,0.537,0.901
+all,plain,XGBR,T,XGBR,0.741,0.728,673.631
+all,plain,XGBR,K,XGBR,0.883,0.66,200.673
+all,plain,XGBR,b,XGBR,0.763,0.7,654.967
+all,plain,XGBR,a,XGBR,0.698,0.28,1.663
+all,plain,XGBR,K (true T as input),XGBR,0.994,0.862,96.017
+all,plain,XGBR,a (true b as input),XGBR,0.999,0.741,0.878
+all,plain,GBR,T,GBR,0.742,0.838,521.93
+all,plain,GBR,K,GBR,0.843,0.753,159.192
+all,plain,GBR,b,GBR,0.767,0.883,503.079
+all,plain,GBR,a,GBR,0.327,0.283,1.571
+all,plain,GBR,K (true T as input),GBR,0.986,0.845,108.755
+all,plain,GBR,a (true b as input),GBR,0.967,0.736,0.831
+all,plain,RF,T,RF,0.683,0.629,734.493
+all,plain,RF,K,RF,0.886,0.769,175.258
+all,plain,RF,b,RF,0.699,0.627,805.381
+all,plain,RF,a,RF,0.509,0.197,1.625
+all,plain,RF,K (true T as input),RF,0.987,0.865,92.376
+all,plain,RF,a (true b as input),RF,0.915,0.718,0.963
+all,plain,BEST,T,GBR,0.742,0.838,521.93
+all,plain,BEST,K,XGBR,0.877,0.761,161.43
+all,plain,BEST,b,GBR,0.767,0.883,503.079
+all,plain,BEST,a,RF,0.412,0.437,1.34
+all,plain,BEST,K (true T as input),XGBR,0.994,0.862,96.017
+all,plain,BEST,a (true b as input),RF,0.915,0.718,0.963
+all,log,XGBR,T,XGBR,0.933,0.926,358.372
+all,log,XGBR,K,XGBR,0.983,0.784,150.409
+all,log,XGBR,b,XGBR,0.758,0.9,433.562
+all,log,XGBR,a,XGBR,0.936,0.604,1.059
+all,log,XGBR,K (true T as input),XGBR,0.994,0.862,96.017
+all,log,XGBR,a (true b as input),XGBR,0.999,0.741,0.878
+all,log,GBR,T,GBR,0.637,0.855,406.174
+all,log,GBR,K,GBR,0.902,0.804,152.889
+all,log,GBR,b,GBR,0.635,0.854,495.536
+all,log,GBR,a,GBR,0.82,0.619,0.959
+all,log,GBR,K (true T as input),GBR,0.986,0.845,108.755
+all,log,GBR,a (true b as input),GBR,0.967,0.736,0.831
+all,log,RF,T,RF,0.573,0.53,513.432
+all,log,RF,K,RF,0.905,0.747,147.172
+all,log,RF,b,RF,0.522,0.958,310.117
+all,log,RF,a,RF,0.619,0.659,1.058
+all,log,RF,K (true T as input),RF,0.987,0.865,92.376
+all,log,RF,a (true b as input),RF,0.915,0.718,0.963
+all,log,BEST,T,GBR,0.637,0.855,406.174
+all,log,BEST,K,XGBR,0.919,0.818,139.651
+all,log,BEST,b,XGBR,0.758,0.9,433.562
+all,log,BEST,a,RF,0.787,0.665,1.08
+all,log,BEST,K (true T as input),XGBR,0.994,0.862,96.017
+all,log,BEST,a (true b as input),RF,0.915,0.718,0.963

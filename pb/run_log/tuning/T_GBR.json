@@ -1,0 +1,17 @@
+{
+ "tag": "T_GBR",
+ "family": "GBR",
+ "best_params": {
+  "loss": "squared_error",
+  "n_estimators": 177,
+  "learning_rate": 0.24934250341792488,
+  "max_depth": 2,
+  "min_samples_leaf": 4,
+  "subsample": 0.6830045919295807,
+  "max_features": "sqrt"
+ },
+ "best_value": 0.5250460389512749,
+ "n_trials": 100,
+ "seconds": 47.6,
+ "fingerprint": "6840d2ecb8e5cc39591a4610843cf667"
+}
